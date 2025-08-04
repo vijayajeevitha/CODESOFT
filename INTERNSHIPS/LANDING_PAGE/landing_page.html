@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Landing Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family:'Segoe UI', sans-serif;
+    }
+
+    body{
+      background-image:url('nights.webp');
+      background-repeat:no-repeat;
+      background-size:cover;
+      opacity:0.9;
+      color:white;
+    }
+    header {
+      background-color: #0077cc;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 23px;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      padding: 60px 20px;
+      text-align: center;
+      background-image:url('');
+      background-repeat:no-repeat;
+      background-size:cover;
+      opacity:0.9;
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 45px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 600px;
+      margin: 0 auto;
+      font-weight:bold;
+    }
+
+    .hero a{
+      margin: top 600px;
+      text-decoration:none;
+      color:rgb(30, 40, 237);
+      margin:0px;
+      padding:2px 3px;
+      background-color:white;
+    }
+    .features {
+      display: flex;
+      justify-content: space-around;
+      padding: 50px 20px;
+    }
+
+    .feature-box {
+      padding: 20px;
+      border-radius: 30px;
+      width: 30%;
+      box-shadow: 0 0 10px rgba(26, 22, 22, 0.795);
+      text-align: center;
+      background-color: rgba(117, 109, 205, 0.164);
+      border:groove;
+    }
+
+    .feature-box h3 {
+      margin-bottom: 10px;
+      color: #0ddbcd;
+    }
+    .feature-box p{
+      color:rgb(0, 213, 255);
+    }
+
+    .skills{
+      display:flex;
+      justify-content:space-around;
+      padding:50px 20px;
+    }
+    .skill-box{
+      width:20%;
+      background-color:rgba(255, 255, 255, 0.16);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      position:relative;
+      bottom:0;
+      border-radius:50px;
+      border-style: groove;
+    }
+
+    .skills p{
+      font-weight:bold;
+      padding-top:20px;
+    }
+    #p1{
+      padding-top:30px;
+text-align: center;
+font-size:large;
+font-weight:bold;
+    }
+    #p2{
+      padding-top:30px;
+text-align: center;
+font-size:large;
+font-weight:bold;
+    }
+    .skills h3{
+      color:rgb(70, 9, 239);
+      background-color:white;
+      border-radius:70px;
+    }
+     #p2 span{
+      text-decoration:underline;
+      color:aqua;
+      font-family:cursive;
+    }
+    footer{
+      background-color:rgb(25, 18, 222);
+      text-align:center;
+      opacity:0.9;
+      color:white;
+      padding:10px 15px;
+      font-weight:bold;
+
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to my landing page</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="../PORTFOLIO_CREATION/about.html">About</a>
+      <a href="../PORTFOLIO_CREATION/contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Hello, I’m Vijaya Jeevitha</h2>
+    <p>A passionate Web Developer building responsive websites with HTML, CSS & JavaScript.</p>
+    <br><br>
+    <a href="../PORTFOLIO_CREATION/contact.html">Contact Me</a>
+
+
+  </section>
+
+  <hr>
+  <p id="p1">Features you get</p>
+
+  <section class="features">
+    <div class="feature-box">
+      <h3>Fast</h3>
+      <p>Lightning-fast performance and quick loading times for better user experience.</p>
+    </div>
+    <div class="feature-box">
+      <h3>Responsive</h3>
+      <p>Designed to look great on all devices, from desktops to mobile phones.</p>
+    </div>
+    <div class="feature-box">
+      <h3>Creative</h3>
+      <p>Visually appealing layout with attention to alignment, spacing, and color.</p>
+    </div>
+  </section>
+
+  <hr>
+
+  <p id="p2">What <span>Skills</span> You Will Learn</p>
+
+  <section class="skills">
+    <div class="skill-box">
+      <h3>HTML5</h3>
+      <p>Structure your webpages with clean and semantic code.</p>
+    </div>
+    <div class="skill-box">
+      <h3>CSS3</h3>
+      <p>Design beautiful layouts with colors, grids, and animations.</p>
+    </div>
+    <div class="skill-box">
+      <h3>JavaScript</h3>
+      <p>Make your websites interactive and dynamic.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Vijaya Jeevitha. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

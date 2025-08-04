@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image:url('bg.jpg');
+            background-size:cover;
+            background-repeat:no-repeat;
+            height:auto;
+        }
+.head h1{
+    text-align:center;
+    background:linear-gradient(to right,black,violet,pink);
+    text-shadow:0 2px 10px purple;
+}
+input[type="text"]{
+    padding-left:20px;
+    margin-top:0px;
+    border-radius:10px;
+    font-size:larger;
+    height:50px;
+}
+.button-box{
+    border:groove black 5px;
+   background:linear-gradient(to right,black,violet,pink);
+    width:30%;
+    height:500px;
+    text-align:center;
+    /* padding:10px 15px; */
+    border-radius:20px;
+    line-height:2;
+    margin-left:35%;
+    margin-top:10%;
+    background-position:center;
+    box-shadow:1px 1px 7px rgb(234, 10, 193);
+
+}
+.buttons{
+    padding:10px 15px;
+    border-radius:5px;
+}
+.buttons button{
+    font-size:30px;
+    border-radius:5px;
+    padding:10px 15px;
+    margin:5px;
+}
+button:hover{
+    background-color: rgba(3, 253, 253, 0.942);
+
+}
+.same{
+    background-color: rgba(181, 60, 150, 0.629);
+    color:blue;
+}
+.same1{
+    background-color: rgba(255, 0, 234, 0.393);
+    color:white
+}
+ 
+    </style>
+</head>
+
+<header>
+    <div class="head">
+        <h1>The Simple Dynamic Calculator</h1>
+    </div>
+</header>
+<body>
+ <h1></h1>
+    
+<div class="button-box">
+    
+        <h1>Calculator</h1>
+        <hr>
+
+    <input type="text" id="display" placeholder="Enter a number" readonly >
+    <div class="buttons">
+        <button  class="same" onclick="Calculator('%')">%</button>
+    <button class="same" onclick="Calculator('/')">/</button>
+    <button class="same" onclick="Calculator('*')">*</button>
+    <button class="same1" onclick="clearDisplay()">c</button>
+    <br>
+    <button onclick="Calculator('9')">9</button>
+    <button onclick="Calculator('8')">8</button>
+    <button onclick="Calculator('7')">7</button>
+    <button  class="same1" onclick="Calculator('+')">+</button>
+    <br>
+    <button onclick="Calculator('6')">6</button>
+    <button onclick="Calculator('5')">5</button>
+    <button onclick="Calculator('4')">4</button>
+    <button class="same1" onclick="">-</button>
+    <br>
+    <button onclick="Calculator('3')">3</button>
+    <button onclick="Calculator('2')">2</button>
+    <button onclick="Calculator('1')">1</button>
+    <button class="same1" onclick="calculation()">=</button>
+</div>
+</div>
+
+<script src="calculator.js"></script>
+</body>
+</html>
